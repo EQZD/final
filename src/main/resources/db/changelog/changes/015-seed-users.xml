@@ -8,7 +8,7 @@
     <changeSet id="015-seed-users" author="akim">
         <insert tableName="users">
             <column name="email" value="adminakim@mail.com"/>
-            <column name="password_hash" value="$2b$10$YCF69zJO1kSKGm9Y6mWFo.847NEr.V2SS66EaFoQWY3ltIYAuRJsC"/>
+            <column name="password_hash" value="$2b$10$w7UhzQ1K..hIf9M1o8QzIuXGvH5YoiTHe/AxYbbWS9E03CtaQHCf2"/>
             <column name="full_name" value="Akim Shakirov"/>
             <column name="enabled" valueBoolean="true"/>
         </insert>
